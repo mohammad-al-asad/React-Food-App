@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "watch": "tsc -w",
-    "dev": "nodemon dist/index.js",
+    "dev": "node initiate && nodemon dist/index.js",
     "server": "concurrently \"npm run watch\" \"npm run dev\"",
-    "start": "node dist/index.js"
+    "start": "node initiate && node dist/index.js"
   },
   "keywords": [],
   "author": "",
